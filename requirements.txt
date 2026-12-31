@@ -22,10 +22,10 @@ narwhals==2.12.0
 numpy==2.3.5
 packaging==25.0
 pandas==2.3.3
-pillow==13.0.0
+pillow==12.2.0
 playwright==1.55.0
 protobuf==6.33.5
-pyarrow==26.0.1
+pyarrow==21.0.0
 pydantic==2.12.5
 pydantic_core==2.41.5
 pydeck==0.9.1
